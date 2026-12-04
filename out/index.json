@@ -2,6 +2,7 @@
  "scans": [
   "W_I_OS",
   "airi_sign",
-  "utcn_sigla"
+  "utcn_sigla",
+  "montran_sigla"
  ]
 }

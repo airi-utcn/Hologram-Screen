@@ -78,6 +78,12 @@ The UTCN logo is the exception to "copy it across": the official file is dark in
 so `client/logos/3-utcn.svg` is `logo/utcn-logo-color.svg` with the dark ink turned white and the red kept. As the
 third file it hangs on the left, outside the AIRi one.
 
+The Montran logo is made the same way, from a vector copy built here because Montran publishes its logo only as PNG:
+`logo/trace_montran.py` redraws the mark (it is all straight bars) and traces the lettering from the largest PNG on
+montran.com (`logo/montran-logo-footer.png`) into `logo/montran-logo-color.svg`. `client/logos/4-montran.svg` is
+that file with the grey mark turned white and the teal kept; as the fourth file it hangs on the right, outside the
+5G SHARE one.
+
 Logos are sized to what they hang on. Beside a board the board sets the scale; on a plain wall they scale with the
 wall, because a sports hall is seen from three times as far away as a classroom. In a room with no board they hang
 on the end wall, either side of the middle.
@@ -598,9 +604,14 @@ in place.
   the quickest way to see the data on the real display without Unity.
 - Keys are the same as in Unity, plus ← → (switch scan), R (spin), D (depth
   sway), [ ] (noise threshold), H (help), drag and wheel.
-- Besides scans it shows plain 3D models: the **AIRi sign** (`out/airi_sign/`)
-  and the **UTCN sigla** (`out/utcn_sigla/`) are in the list, reached with
-  ← → or directly with `…/viewer/?scan=utcn_sigla`. To add another, make a
+- Besides scans it shows plain 3D models: the **AIRi sign** (`out/airi_sign/`),
+  the **UTCN sigla** (`out/utcn_sigla/`) and the **Montran sigla**
+  (`out/montran_sigla/`) are in the list, reached with ← → or directly with
+  `…/viewer/?scan=montran_sigla`. The Montran one is built without Blender:
+  `python3 exporter/montran_sigla.py` extrudes `logo/montran-logo-color.svg`
+  into `models/montran_sigla/montran_sigla.glb` (mark 8 and lettering 6 SVG
+  units deep, 2 m wide like the UTCN one), which is copied to
+  `out/montran_sigla/model.glb`. To add another, make a
   folder in `out/` holding `model.glb` and a `meta.json` with
   `"kind": "model"`, a `name` and a `title`, and add the folder name to
   `out/index.json`. The model keeps its own colours and is scaled and centred
