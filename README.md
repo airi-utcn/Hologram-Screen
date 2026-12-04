@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # UC7 — Lesson-aware 3D scene streaming for holographic classrooms
 
 A testbed for **SOTA UC7 §1: Three-Dimensional Scene Representation for Immersive XR Streaming**.
@@ -492,7 +491,7 @@ counts for zero. **QoE** = 1 − weighted mean penalty.
 3. **Independent image-based quality measure**, so policies stop being graded by their own objective.
 4. **Real captures** (e.g. 8i VFB point-cloud sequences) or a trained 3DGS scene.
 5. **Multiple viewers** sharing one uplink, each following the lesson from a different seat.
-=======
+
 # hologram-oct
 
 This project shows the Python-generated OCT figure (OCT volume and MIRAGE fluid
@@ -669,12 +668,10 @@ in place.
   commit it to a public repo.
 - The figure itself says the segmentation is approximate and not validated. The
   overlay repeats this.
->>>>>>> 378bf9e (add readme)
 
 ## Layout
 
 ```
-<<<<<<< HEAD
 xrstream/
   geometry.py   parametric primitives, LOD by resolution, colours, part ids, surface point sampling
   font.py       single-stroke font for board writing
@@ -695,7 +692,6 @@ client/         three.js viewer: HUD, captions, animation player (incl. fire, bl
 lessons/        lesson plans (JSON) and how to write one
 tests/          132 tests
 results/        benchmark output: rooms, congested link, lessons
-=======
 exporter/plotly_to_hld.py     Plotly → GLB + raw volume + meta (stdlib only)
 exporter/example_hook.py      two-line hook for the generating script
 export.sh                     batch export into out/
@@ -707,5 +703,4 @@ unity/Assets/Hololuminescent/OCT/
   Editor/OctImporter.cs       HLD ▸ Import OCT Export… (GLB reader, HDRP materials, prefab, ObjectSwitcher)
 viewer/                       three.js preview / HLD full-screen player (three.js vendored)
 docs/HOLOGRAM_CONTEXT.md      hardware + Unity project notes
->>>>>>> 378bf9e (add readme)
 ```
