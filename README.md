@@ -609,7 +609,7 @@ in place.
   (`out/montran_sigla/`) are in the list, reached with ← → or directly with
   `…/viewer/?scan=montran_sigla`. The Montran one is built without Blender:
   `python3 exporter/montran_sigla.py` extrudes `logo/montran-logo-color.svg`
-  into `models/montran_sigla/montran_sigla.glb` (mark 8 and lettering 6 SVG
+  into `models/montran_sigla/montran_sigla.glb` (mark 10 and lettering 7.5 SVG
   units deep, 2 m wide like the UTCN one), which is copied to
   `out/montran_sigla/model.glb`. To add another, make a
   folder in `out/` holding `model.glb` and a `meta.json` with

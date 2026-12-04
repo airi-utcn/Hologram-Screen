@@ -31,8 +31,8 @@ SMOOTH_DEG = 30         # side walls meeting at less than this are shaded as one
 # them), roughness. The mark stands further out than the lettering, so it reads
 # as the front layer when the sigla turns.
 PARTS = {
-    "#6D6D6C": ("Montran_Grey", 8.0, 0.45),    # the mark
-    "#009681": ("Montran_Teal", 6.0, 0.35),    # MONTRAN
+    "#6D6D6C": ("Montran_Grey", 10.0, 0.45),    # the mark
+    "#009681": ("Montran_Teal", 7.5, 0.35),    # MONTRAN
 }
 
 

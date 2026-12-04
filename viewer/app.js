@@ -365,7 +365,12 @@ const clock = new THREE.Clock();
 renderer.setAnimationLoop(() => {
   const dt = Math.min(clock.getDelta(), 0.05), t = clock.elapsedTime;
   if (current) {
-    if (state.spin) current.spinner.rotation.y += dt * 0.35;
+    // auto-spin: 0.35 rad/s facing the viewer, easing up to 4x that while the
+    // back is turned, so the mirrored back half passes quickly
+    if (state.spin) {
+      const back = (1 - Math.cos(current.spinner.rotation.y)) / 2;   // 0 front .. 1 back
+      current.spinner.rotation.y += dt * 0.35 * (1 + 3 * back * back);
+    }
     // depth sway: small figure-8 of the whole object, adds motion parallax cues
     current.root.rotation.set(state.sway ? Math.sin(t * 0.9) * 0.05 : 0,
                               state.sway ? Math.sin(t * 0.45) * 0.12 : 0, 0);
